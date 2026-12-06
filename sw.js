@@ -1,6 +1,6 @@
 // Guarda os arquivos do app para abrir mesmo sem internet.
 // Mapas, satélite, rotas e busca de endereço sempre vêm da internet.
-const CACHE = 'caminhada-v36';
+const CACHE = 'caminhada-v37';
 const FILES = ['./', 'index.html', 'style.css?v=36', 'app.js?v=36', 'rota-oficial.js?v=36', 'rota-dutra.js?v=36', 'rota-fe.js?v=36', 'paradas.js?v=36', 'alertas.json', 'manifest.json', 'icon.svg',
   'https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js',
   'https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css'];

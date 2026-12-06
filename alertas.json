@@ -1,9 +1,9 @@
 {
  "verificado": "2026-11-22",
- "atualizado": "2026-11-22T16:00",
- "para": "30/10/2027",
+ "atualizado": "2026-12-06T12:30",
+ "para": "9/10/2027",
  "caminhada": {
-  "data": "2027-10-30",
+  "data": "2027-10-09",
   "km": 50,
   "kmOrigem": "planejamento",
   "kmMotivo": "",
@@ -44,15 +44,19 @@
    ]
   },
   {
-   "id": "finados",
+   "id": "feriado-aparecida",
    "nivel": "info",
    "rota": "todas",
-   "titulo": "Feriadão de Finados: terça, 2/11/2027",
-   "texto": "A caminhada é no sábado, 30/10, começo do feriadão de Finados (muita gente emenda a segunda, 1/11). Espere estradas e Aparecida cheias, principalmente a Régis Bittencourt e a Dutra na sexta à noite. Comece a andar cedo para fugir do calor e chegar com luz do dia.",
+   "titulo": "Feriadão de Nossa Senhora Aparecida: terça, 12/10/2027",
+   "texto": "A caminhada é no sábado, 9/10, começo do feriadão (muita gente emenda a segunda, 11/10) e dentro da semana da romaria. Em 2026, nessa época, a RioSP manteve pontos de orientação 24 horas até o domingo anterior ao dia 12 e fechou faixas e alças em alguns trechos da Dutra para os romeiros. Espere estradas e Aparecida cheias, principalmente a Régis Bittencourt e a Dutra na sexta à noite. Comece a andar cedo para chegar com luz do dia: o pôr do sol em 9/10 é perto das 18h.",
    "fontes": [
     {
-     "nome": "Lei 10.607/2002 (feriados nacionais)",
-     "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10607.htm"
+     "nome": "Lei 6.802/1980 (12 de outubro, feriado nacional)",
+     "url": "https://www.planalto.gov.br/ccivil_03/leis/l6802.htm"
+    },
+    {
+     "nome": "Pontos de orientação da RioSP em 2026",
+     "url": "https://rodovias.motiva.com.br/riosp/noticias/2026/outbro/pontos-de-orientacao-da-riosp-atendem-cerca-de-30-mil-romeiros-n/"
     }
    ]
   },

@@ -28,7 +28,7 @@ const SANTUARIO = { nome: 'Santuário Nacional de Aparecida', p: [-22.850521, -4
 // a distância quando sair o anúncio de quantos km da Via Dutra serão fechados para os romeiros.
 const CFG_KEY = 'caminhada-aparecida-config';
 const CAMINHADA_PADRAO = {
-  data: '2027-10-30', km: 50, kmOrigem: 'planejamento',
+  data: '2027-10-09', km: 50, kmOrigem: 'planejamento',
   inicio: '05:00',                                         // hora de começar a andar
   origem: { nome: 'Rua Campinas, 51 (Cabral)', cidade: 'Curitiba', p: [-25.4018225, -49.2490164] }, // de onde sai de carro na véspera
   paradaCadaH: 2, paradaMin: 30,                           // no carro: 30 min de parada a cada 2 h de estrada
